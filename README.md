@@ -33,7 +33,7 @@ DevOps Engineer with **3.5+ years of experience** building, automating, and runn
 
 1. **[Multi-AZ AWS Cloud Infrastructure Automation using Terraform](https://github.com/UmeshChandra2001/aws-terraform-multi-az-infra)**
    - Modular Terraform and CloudFormation IaC provisioning multi-AZ VPCs, Subnets, Internet/NAT Gateways, Route Tables, Security Groups, NACLs, ALB, Auto Scaling Groups, Route 53, KMS, IAM, and CloudWatch alarms with GitHub Actions `plan`/`validate` checks and S3 remote state locking.
-2. **[End-to-End CI/CD, GitOps & Observability Platform on Amazon EKS](https://github.com/UmeshChandra2001/eks-gitops-observability-platform)**
+2. **[End-to-End CI/CD, GitOps & Observability Platform on Amazon EKS](https://github.com/UmeshChandra2001/eks-gitops-platform)**
    - Automated Jenkins and GitHub Actions pipelines with SonarQube SAST, Trivy image scanning, and multi-stage Docker builds pushed to Amazon ECR, paired with Helm, Argo CD GitOps delivery, HPA autoscaling, and Prometheus/Grafana/CloudWatch monitoring.
 3. **[Automated DevSecOps CI/CD Pipeline (`docker-webapp-k8s`)](https://github.com/UmeshChandra2001/docker-webapp-k8s)**
    - End-to-end Java web application pipeline integrating Git, Maven, SonarQube, Nexus Repository Manager, Trivy vulnerability scanning, Docker Hub, and container orchestration.
